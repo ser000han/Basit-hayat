@@ -1,0 +1,6 @@
+{
+  "name": "Kalkan VPN",
+  "description": "Varsayılan olarak tüm internet trafiğini engelleyen, beyaz liste tabanlı bağımsız VPN ve güvenlik duvarı yönetim paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
